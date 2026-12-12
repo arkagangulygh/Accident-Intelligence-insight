@@ -1,0 +1,16 @@
+{
+  "name": "Road Accident Dashboard Theme",
+  "dataColors": ["#3B82F6", "#F59E0B", "#EF4444", "#10B981", "#8B5CF6"],
+  "background": "#111827",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#3B82F6",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "outspace": [{ "color": { "solid": { "color": "#111827" } } }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#1f2937" } } }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    }
+  }
+}
